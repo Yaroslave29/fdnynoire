@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css?family=Oswald&display=swap');
+
+body {
+    font-family: Oswald, serif;
+    background: linear-gradient(90deg, #120099 0%, #b80000 100%);
+}
+
+p {
+    color: rgb(0, 0, 0);
+}
+
+.nav-link {
+    color: rgb(187, 23, 23);
+}
+
+.navbar-nav .nav-link.active {
+    color: rgb(175, 165, 165);
+}
+
+.navbar-brand>img {
+    width: 35px;
+}
+
+.navbar-toggler {
+    background-color: rgb(8, 140, 255);
+}
+
+.buro {
+    text-align: center;
+}
+
+.container-fluid {
+    text-align: center;
+}
+
+.a {
+    text-align: center;
+    margin: 0;
+    
+}
+
+.sidebar {
+    color:rgb(0, 0, 0);
+    background: linear-gradient(90deg, #2c8d11 0%, #00aaff 100%);
+}
+
+.irescue1 {
+    justify-content:center;
+    
+}
+
+    .col-lg-9 {
+        padding-left: 10em;
+    }
+
+.captain {
+    font-size: 30px;
+    color: #000;
+    padding-left: 270px;
+}
+
+.Gale {
+    font-size: 30px;
+    color: #000;
+    width: 250px;
+    margin: 0;
+    border: 0;
+    padding-left: 3em;
+}
+
+.harding {
+    font-size: 30px;
+    color: #000;
+    width: 250px;
+    margin: 0;
+    border: 0;
+    padding-left: 6em;
+}
+
+.nelson {
+    font-size: 30px;
+    color: #000;
+    width: 250px;
+    margin: 0;
+    border: 0;
+    padding-left: 9em;
+}
+
+.iEMS1 {
+    width: 100px;
+}
+
+.rescue-text1 {
+    margin-top: 60px;
+}
+
+.EMS-text1 {
+    margin-top: 60px;
+}
+
+.rescue-text2 {
+    margin-top: 60px;
+}
+
+.rescue-text2>a {
+    text-decoration: none;
+}
+
+h1 {
+    color: #000;
+    text-align: center;
+    font-size: 70px;
+}
+
+h4 {
+    color:rgb(0, 0, 0);
+    text-align: center;
+    font-size: xx-large;
+}
+
+h3 {
+    color:rgb(0, 0, 0);
+}
+
+.card {
+    background: linear-gradient(90deg, #2c8d11 0%, #00aaff 100%);
+    color: rgb(0, 0, 0);
+}
+
+.card a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+
+
+.slide-text,
+.footer-text {
+    color: rgb(0, 0, 0);
+    
+}
+
+footer {
+    background: linear-gradient(360deg, #120099 0%, #b80000 100%);
+}
+
+.media-links {
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 755px) {
+    .carousel-indncators {
+    display: none;
+    }
+}
